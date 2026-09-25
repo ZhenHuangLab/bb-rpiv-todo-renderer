@@ -2,7 +2,7 @@ import type { BbPluginApi } from "@get-bb/plugin-sdk";
 import { replayTodoArgs } from "./replay";
 import { TODO_TEXT_MAX_LENGTH, type Task, type TodoItem } from "./types";
 
-const EVENT_PAGE = 500;
+const EVENT_PAGE = 100;
 const EVENT_PAGE_CAP = 40;
 
 function trimAndTruncate(value: string): string {
